@@ -1,0 +1,1 @@
+The aim of the project **#iitmconnect** is to be a self sufficient application that connects the Alumni and Students body with IITM.
