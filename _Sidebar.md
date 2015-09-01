@@ -1,7 +1,7 @@
-[**Home**](https://github.com/IAR-Webops/IITMConnect/wiki)  
-[**About**](https://github.com/IAR-Webops/IITMConnect/wiki/About)  
-[**Admin Page**](https://github.com/IAR-Webops/IITMConnect/wiki/Admin-Page)
-* User Management
-* Event Management
-* Mail Management
-* Administrators
+* [**Home**](https://github.com/IAR-Webops/IITMConnect/wiki)  
+* [**About**](https://github.com/IAR-Webops/IITMConnect/wiki/About)  
+* [**Admin Page**](https://github.com/IAR-Webops/IITMConnect/wiki/Admin-Page)
+  * [User Management](https://github.com/IAR-Webops/IITMConnect/wiki/User-Management)
+  * [Event Management](https://github.com/IAR-Webops/IITMConnect/wiki/Event-Management)
+  * [Mail Management](https://github.com/IAR-Webops/IITMConnect/wiki/Mail-Management)
+  * [Administrators](https://github.com/IAR-Webops/IITMConnect/wiki/Administrators)
