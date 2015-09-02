@@ -9,7 +9,7 @@ Visit the IITMConnect URL. Since you are not yet signed in, you will be redirect
 ### Step 1 : Log in
 The Login Page looks like this.     
 
-![Login Page](https://lh4.googleusercontent.com/-tuzqjEXxqbrcj8fCiXmttUf0HLfCT7lrFRh80INsFXx1E67LaKfROtp2pK435Wt9SDzJopHi-riA1Q=w1893-h781)
+![Login Page](http://iitmconnect.iitmadras.in/wiki/first_time_user/1.png)
 
 We currently let users log in only via Social Accounts. This saves us the trouble of account verification and maintenance. Also the users need not create and remember another password specifically for IITMConnect.    
 
