@@ -5,3 +5,4 @@
   * [Event Management](https://github.com/IAR-Webops/IITMConnect/wiki/Event-Management)
   * [Mail Management](https://github.com/IAR-Webops/IITMConnect/wiki/Mail-Management)
   * [Administrators](https://github.com/IAR-Webops/IITMConnect/wiki/Administrators)
+* [**Developers**](https://github.com/IAR-Webops/IITMConnect/wiki/Developers)
