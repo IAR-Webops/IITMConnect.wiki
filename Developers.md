@@ -6,6 +6,7 @@ The IITMConnect App is built on [Laravel Framework](http://laravel.com/).
 ## Step 1 - Install Composer
 Laravel utilizes [Composer](https://getcomposer.org/) to manage its dependencies. First, download a copy of the `composer.phar`. Once you have the PHAR archive, you can either keep it in your local project directory or move to `usr/local/bin` to use it globally on your system. 
 
+## Step 2 - Clone Repository
 Clone the repository on your localhost
 
     git clone https://github.com/IAR-Webops/IITMConnect.git
