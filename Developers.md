@@ -22,4 +22,7 @@ If you run into permission issues refer to the [Installation](http://laravel.com
 
 ## Step 3 - Database Credentials
 
-Enter your db credentials in `app/config` directory. 
+Enter your db credentials in `app/config` directory.     
+Open the file named `database.config.example` and enter your database credentials under the **mysql** array.
+Then rename the file as `database.config`.    
+You can refer to the file [here](https://github.com/IAR-Webops/IITMConnect/blob/master/app/config/database.php.example)
