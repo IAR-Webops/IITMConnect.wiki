@@ -14,3 +14,12 @@ After cloning the repository, install the project dependencies by running
 
     composer install
 
+After following the above instructions, test to see if everything is in order by running the application
+
+    php artisan serve
+
+If you run into permission issues refer to the [Installation](http://laravel.com/docs/4.2) instructions given on the Laravel Framework website. If you want exact commands or are setting up the server from scratch then refer to this [Blog Post](http://yashmurty.com/laravel-on-digital-ocean/).
+
+## Step 3 - Database Credentials
+
+Enter your db credentials in `app/config` directory. 
