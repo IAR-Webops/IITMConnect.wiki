@@ -26,3 +26,9 @@ Enter your db credentials in `app/config` directory.
 Open the file named `database.config.example` and enter your database credentials under the **mysql** array.
 Then rename the file as `database.config`.    
 You can refer to the file [here](https://github.com/IAR-Webops/IITMConnect/blob/master/app/config/database.php.example)
+
+## Step 4 - Database Migration
+
+Once you have entered your db credentials, run a db migrate to create the required tables for the IITMConnect App. 
+
+    php artisan migrate --seed
